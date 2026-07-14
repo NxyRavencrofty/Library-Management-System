@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Library Management System - Dashboard</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="nav-brand">
+      <i class="fa-solid fa-book-open"></i> Library Management System
+    </div>
+    <a href="login.html" class="nav-logout">
+      <i class="fa-solid fa-right-from-bracket"></i> Logout
+    </a>
+  </nav>
+
+  <div class="dashboard">
+    <h2>Welcome, Admin</h2>
+    <p class="subtitle">Here's an overview of the library.</p>
+
+    <div class="cards">
+      <div class="card">
+        <i class="fa-solid fa-book card-icon"></i>
+        <div class="card-info">
+          <span class="card-number">1,240</span>
+          <span class="card-label">Total Books</span>
+        </div>
+      </div>
+
+      <div class="card">
+        <i class="fa-solid fa-users card-icon"></i>
+        <div class="card-info">
+          <span class="card-number">385</span>
+          <span class="card-label">Members</span>
+        </div>
+      </div>
+
+      <div class="card">
+        <i class="fa-solid fa-arrow-up-from-bracket card-icon"></i>
+        <div class="card-info">
+          <span class="card-number">57</span>
+          <span class="card-label">Issued Books</span>
+        </div>
+      </div>
+
+      <div class="card">
+        <i class="fa-solid fa-triangle-exclamation card-icon"></i>
+        <div class="card-info">
+          <span class="card-number">12</span>
+          <span class="card-label">Overdue</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="recent">
+      <h3>Recent Activity</h3>
+      <table>
+        <thead>
+          <tr>
+            <th>Book Title</th>
+            <th>Member</th>
+            <th>Date</th>
+            <th>Status</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>The Great Gatsby</td>
+            <td>Aarav Shah</td>
+            <td>July 10, 2026</td>
+            <td><span class="badge issued">Issued</span></td>
+          </tr>
+          <tr>
+            <td>Clean Code</td>
+            <td>Priya Thapa</td>
+            <td>July 9, 2026</td>
+            <td><span class="badge returned">Returned</span></td>
+          </tr>
+          <tr>
+            <td>Atomic Habits</td>
+            <td>Rohan Karki</td>
+            <td>July 8, 2026</td>
+            <td><span class="badge overdue">Overdue</span></td>
+          </tr>
+          <tr>
+            <td>Harry Potter</td>
+            <td>Sita Rai</td>
+            <td>July 7, 2026</td>
+            <td><span class="badge issued">Issued</span></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+</body>
+</html>
